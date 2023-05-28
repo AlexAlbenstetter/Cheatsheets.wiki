@@ -45,7 +45,7 @@ Count files in current directory:
 
 
 
-#Search, find and filter files
+# Search, find and filter files
 Find all files with ending _.txt_ in a a specific directory (e.g. /etc)
 `$ find /directoryname -name '*.txt'`
 
