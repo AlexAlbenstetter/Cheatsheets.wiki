@@ -22,7 +22,7 @@ Display only the time of the current date:
 Print file contents:
 `$ cat filename.txt` <br>
 Count rows, words and characters in file: <br>
-* Output like: 4  4  24  testfile.txt (number of lines, number of words, number of caracters) <br>
+* Output like: 4  4  24  testfile.txt (number of lines, number of words, number of caracters) <br> *
 `$ wc testfile.txt` <br>
 Count only rows/lines in file:
 `$ wc -l testfile.txt` <br>
