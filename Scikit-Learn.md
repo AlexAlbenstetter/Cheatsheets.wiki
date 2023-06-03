@@ -1,6 +1,7 @@
 # Classification
 
 ## Decision Tree Classifier
+Import
 ```python
 from sklearn import tree
 from sklearn.tree import DecisionTreeClassifier
@@ -18,7 +19,7 @@ from sklearn.svm import SVC
 ```
 
 
-### Preprocessing
+# Preprocessing
 Import
 ```python
 from sklearn.preprocessing import StandardSclaer, LabelEncoder
