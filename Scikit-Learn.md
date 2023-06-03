@@ -1,5 +1,11 @@
 # Classification
 
+## Decision Tree Classifier
+```python
+from sklearn import tree
+from sklearn.tree import DecisionTreeClassifier
+```
+
 ## Random Forest Classifier
 Import
 ```python
