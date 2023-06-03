@@ -1,3 +1,15 @@
+# General
+
+Genrally one can apply this step-by-step approach for machine learning in scikit-learn:
+1. Import the model you want to use
+e.g. `from sklearn.tree import DecisionTreeClassifier` 
+2. Make an instance of the Model
+`clf = DecisionTreeClassifier(max_depth = 2, random_state = 0)`
+3. Train the model on the data
+`clf.fit(X_train, Y_train)`
+4. Predict labels of unseen (test) data
+`clf.predict(X_test)`
+
 # Classification
 
 ## Decision Tree Classifier
