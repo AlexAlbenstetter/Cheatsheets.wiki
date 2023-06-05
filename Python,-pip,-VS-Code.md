@@ -1,4 +1,4 @@
-# Python Environments
+# Python Environments with pip
 ## Windows
 
 cd into the directory where you want to create your environment in. Execute command: `code . `
@@ -55,3 +55,9 @@ activate virtual environment with:
 
 deactivate environment:
 `deactivate`
+
+
+# Python Environments with conda
+
+create conda environment with python 3.8
+`conda create -n myenv python=3.8`
