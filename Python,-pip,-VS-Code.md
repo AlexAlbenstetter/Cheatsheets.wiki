@@ -40,6 +40,9 @@ _Press Ctrl + Shirt + P → type in Interpreter → Python: Select Interpreter �
 ![image](https://github.com/AlexAlbenstetter/Cheatsheets/assets/49395556/56c16988-2ef7-4bd1-8984-3b05fcf61466)
 
 
+deactivate environment:
+`deactivate`
+
 ## Linux
 
 create environment:
@@ -49,3 +52,6 @@ cd into bin
 
 activate virtual environment with:
 `source ./activate`
+
+deactivate environment:
+`deactivate`
