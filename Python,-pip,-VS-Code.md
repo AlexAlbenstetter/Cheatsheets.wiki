@@ -42,8 +42,10 @@ _Press Ctrl + Shirt + P → type in Interpreter → Python: Select Interpreter �
 
 ## Linux
 
-Codeblock test
-```python
-s = "Python syntax highlighting"
-print s
-```
+create environment:
+`python -m venv senseoneVE`
+
+cd into bin
+
+activate virtual environment with:
+`source ./activate`
