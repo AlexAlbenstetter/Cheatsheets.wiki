@@ -61,3 +61,6 @@ deactivate environment:
 
 create conda environment with python 3.8
 `conda create -n myenv python=3.8`
+
+activate conda environment
+`conda activate curlvenv`
