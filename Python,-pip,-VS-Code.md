@@ -64,3 +64,9 @@ create conda environment with python 3.8
 
 activate conda environment
 `conda activate curlvenv`
+
+Note: You can install pip packages also in a conda environment, the commands are the same.
+
+Install conda packages e.g. gym: 
+
+`conda install -c conda-forge gym`
