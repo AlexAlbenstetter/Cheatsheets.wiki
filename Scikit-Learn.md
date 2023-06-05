@@ -1,3 +1,7 @@
+# Very good resources
+[Scikit Learn ML Cheatsheet](https://www.kdnuggets.com/2021/01/ultimate-scikit-learn-machine-learning-cheatsheet.html) 
+
+[Algorithm Selection](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
 # General
 
 Genrally one can apply this step-by-step approach for machine learning in scikit-learn:
@@ -9,6 +13,7 @@ e.g. `from sklearn.tree import DecisionTreeClassifier`
 `clf.fit(X_train, Y_train)`
 4. Predict labels of unseen (test) data
 `clf.predict(X_test)`
+
 
 # Classification
 
