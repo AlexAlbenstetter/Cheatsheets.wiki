@@ -55,6 +55,10 @@ after commiting you have to execute `git push` in ordder to push the commits int
 ## git pull
 `git pull`
 
+## git checkout
+`git checkout <branch you want to switch to>`
+
+If you get an error, conduct git pull before running git checkout
 
 
 
