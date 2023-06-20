@@ -63,7 +63,7 @@ create conda environment with python 3.8
 `conda create -n myenv python=3.8`
 
 activate conda environment
-`conda activate curlvenv`
+`conda activate myenv`
 
 Note: You can install pip packages also in a conda environment, the commands are the same.
 
