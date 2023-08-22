@@ -60,6 +60,9 @@ after commiting you have to execute `git push` in ordder to push the commits int
 
 If you get an error, conduct git pull before running git checkout
 
+## git branch
+to check on which branch you are currently on
+
 
 
 
